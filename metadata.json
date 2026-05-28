@@ -1,0 +1,6 @@
+{
+  "name": "Space Event Navigator",
+  "description": "Navigate upcoming space events, rocket launches, exhibitions, and astronomy festivals on an interactive map with search, filters, and custom reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

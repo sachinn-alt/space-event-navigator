@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Compass Tracking North Star (StarlightGold) -->
+    <path
+        android:fillColor="#F9D423"
+        android:pathData="M54,22 L57,32 L67,35 L57,38 L54,48 L51,38 L41,35 L51,32 Z" />
+
+    <!-- Auxiliary sparkle stars -->
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M28,34 L29,38 L33,39 L29,40 L28,44 L27,40 L23,39 L27,38 Z" />
+    <path
+        android:fillColor="#D32DFF"
+        android:pathData="M78,64 L79,68 L83,69 L79,70 L78,74 L77,70 L73,69 L77,68 Z" />
+
+    <!-- Rocket body and thrust trajectory (SpaceCyan) -->
+    <!-- Stylized rocket body angled at 45 degrees pointing top-right -->
+    <path
+        android:fillColor="#00F0FF"
+        android:pathData="M74,34 C72,36 60,48 60,48 L48,48 C48,48 44,52 42,56 C40,60 40,64 40,64 L50,60 C54,58 58,58 58,58 L58,52 C58,52 70,40 72,38 C74,36 74,34 74,34 Z" />
+
+    <!-- Thrust Fire Trajectory (NebulaViolet) -->
+    <path
+        android:fillColor="#D32DFF"
+        android:pathData="M38,62 C34,66 26,78 26,78 L34,78 C34,78 38,70 38,62 Z" />
+        
+    <!-- Outer tracking target scope ring -->
+    <path
+        android:strokeColor="#5000F0FF"
+        android:strokeWidth="1.5"
+        android:pathData="M54,54m-38,0a38,38 0,1 1,76 0a38,38 0,1 1,-76 0" />
+</vector>
